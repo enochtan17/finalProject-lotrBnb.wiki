@@ -1,6 +1,6 @@
 # MVP List
 
-Middle Earth BBnB is an Airbnb clone, an app that allows users to rent out and use properties specific to the Lord of the Rings universe.
+Middle Earth BBnB (bed, breakfast, & 2nd breakfast) is an Airbnb clone, an app that allows users to rent out and use properties specific to the Lord of the Rings universe.
 
 ## 1. Users
 
