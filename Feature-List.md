@@ -8,11 +8,14 @@ Middle Earth BBnB (bed, breakfast, & 2nd breakfast) is an Airbnb clone, an app t
 * A user may demo the site using a demo login.
 * Landing splash page for site. 
 
-## 2. Listings
+## 2. Listings / Bookings
 
 * Owners can list their properties for rent.
 * Users can create / edit / delete their own listings.
 * Users can browse other listings.
+* Users can books properties for certain time periods.
+* Users can remove their bookings.
+* Owners can reject bookings.
 
 ## 3. Reviews
 
@@ -29,17 +32,11 @@ Middle Earth BBnB (bed, breakfast, & 2nd breakfast) is an Airbnb clone, an app t
 * Implement Google Maps API for each listing.
   - For Middle Earth theme using actual Earth map, locations will be set to where they were filmed at in New Zealand.
 
-## 6. Bookings
-
-* Users can books properties for certain time periods.
-* Users can remove their bookings.
-* Owners can reject bookings.
-
-## 7. Search
+## 6. Search
 
 * Search bar allows users to enter criterion for listings such as location, arrival / departure dates, and number of guests.
 * Search goes to listings page showing 
 
-## 8. Amenities
+## 7. Amenities
 
 * Owners can add / edit / delete amenities from their listings.
