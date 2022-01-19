@@ -21,6 +21,7 @@
       zipcode int
       latitude float
       longitude float
+      image_url varchar
       price int
     }
     
