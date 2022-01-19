@@ -1,1 +1,7 @@
-asdf![](file:///Users/enoch/Desktop/Screen%20Shot%202022-01-19%20at%2012.11.52%20PM.png)
+
+
+## users
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| id              | integer   | not null, primary key |
