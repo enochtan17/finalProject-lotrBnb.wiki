@@ -8,14 +8,11 @@ Middle Earth BBnB (bed, breakfast, & 2nd breakfast) is an Airbnb clone, an app t
 * A user may demo the site using a demo login.
 * Landing splash page for site. 
 
-## 2. Listings / Bookings
+## 2. Listings
 
 * Owners can list their properties for rent.
 * Users can create / edit / delete their own listings.
 * Users can browse other listings.
-* Users can books properties for certain time periods.
-* Users can remove their bookings.
-* Owners can reject bookings.
 
 ## 3. Reviews
 
