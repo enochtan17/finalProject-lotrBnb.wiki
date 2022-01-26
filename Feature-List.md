@@ -34,6 +34,12 @@ Middle Earth BBnB (bed, breakfast, & 2nd breakfast) is an Airbnb clone, an app t
 * Search bar allows users to enter criterion for listings such as location, arrival / departure dates, and number of guests.
 * Search goes to listings page showing 
 
-## 7. Amenities
+## 7. Bookings
+
+* Users can book listings with calendar inputs.
+* Users can cancel bookings.
+* Owners can reject bookings.
+
+## 8. Amenities
 
 * Owners can add / edit / delete amenities from their listings.
